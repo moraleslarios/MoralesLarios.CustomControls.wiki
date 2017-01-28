@@ -8,4 +8,4 @@ CustomControls is a XAML library for .NET Applications.
 
 ### Controls Avaliables
 
-* SearchAll
+* [SearchAll](https://github.com/moraleslarios/MoralesLarios.CustomControls/wiki/SearchAll)
