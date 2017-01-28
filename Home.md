@@ -1,5 +1,10 @@
 # MoralesLarios.CustomControls
 
+  
+CustomControls is a XAML library for .NET Applications.
+
+### Requirements
+4.5.2 .NET Framework or newest.
 
 ### Controls Avaliables
 
