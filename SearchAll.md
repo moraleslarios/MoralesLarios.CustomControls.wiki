@@ -1,1 +1,1 @@
-# SearchAll
+SearchAll is a control to make search easy and quick. SearchAll reduce time and effort with a very cool template and friendly interface.
